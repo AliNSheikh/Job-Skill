@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Job Apply Assistant settings</title>
+<style>
+  body { font: 14px/1.5 system-ui, sans-serif; max-width: 560px; margin: 40px auto; padding: 0 20px; color: #111827; }
+  label { display: block; margin: 16px 0 4px; font-weight: 600; }
+  input { width: 100%; padding: 9px 10px; border: 1px solid #d1d5db; border-radius: 8px; font: inherit; box-sizing: border-box; }
+  button { margin-top: 18px; padding: 9px 16px; border: 0; border-radius: 8px; background: #2563eb; color: #fff; font: inherit; cursor: pointer; }
+  #out { margin-top: 14px; white-space: pre-line; }
+  .ok { color: #047857; } .err { color: #b91c1c; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+  <h1>Job Apply Assistant</h1>
+  <p>Connect the extension to the backend your custom GPT uses. Both must use the same server and API key.</p>
+  <label for="url">Server URL</label>
+  <input id="url" placeholder="https://your-backend.example.com">
+  <label for="key">API key</label>
+  <input id="key" type="password" placeholder="The API_KEY you set on the server">
+  <button id="save">Save and test</button>
+  <div id="out"></div>
+  <h2>Then sign in to each site in this Chrome</h2>
+  <ul>
+    <li><a href="https://www.linkedin.com/login" target="_blank">LinkedIn</a></li>
+    <li><a href="https://secure.indeed.com/auth" target="_blank">Indeed</a></li>
+    <li><a href="https://www.naukrigulf.com/jobseeker/login" target="_blank">NaukriGulf</a></li>
+  </ul>
+  <p>The extension never sees or stores your passwords. It only notices whether you're signed in when you visit each site, and tells your GPT.</p>
+  <script src="options.js"></script>
+</body>
+</html>

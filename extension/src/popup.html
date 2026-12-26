@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 300px; margin: 0; font: 13px/1.45 system-ui, sans-serif; color: #111827; }
+  header { padding: 12px 14px; background: #111827; color: #fff; }
+  header b { font-size: 14px; }
+  #conn { font-size: 12px; opacity: .8; margin-top: 2px; }
+  main { padding: 12px 14px; display: grid; gap: 8px; }
+  button { width: 100%; padding: 9px 10px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; font: inherit; cursor: pointer; text-align: left; }
+  button.primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+  button:disabled { opacity: .45; cursor: default; }
+  small { color: #6b7280; display: block; }
+  #msg { min-height: 18px; font-size: 12px; color: #374151; white-space: pre-line; }
+  footer { padding: 8px 14px 12px; font-size: 12px; color: #6b7280; display: flex; justify-content: space-between; }
+  a { color: #2563eb; cursor: pointer; text-decoration: none; }
+</style>
+</head>
+<body>
+  <header><b>Job Apply Assistant</b><div id="conn">Checking…</div></header>
+  <main>
+    <div id="page"><small>Open a LinkedIn, Indeed or NaukriGulf page.</small></div>
+    <button id="capture">Capture jobs on this page<small>Sends listings to your GPT queue</small></button>
+    <button id="autofill" class="primary">Autofill this application<small>Fills saved answers. You press Submit. (Alt+Shift+F)</small></button>
+    <button id="applied">Mark this job as applied<small>For jobs you applied to by hand</small></button>
+    <div id="msg"></div>
+  </main>
+  <footer><a id="opts">Settings</a><span id="counts"></span></footer>
+  <script src="popup.js"></script>
+</body>
+</html>

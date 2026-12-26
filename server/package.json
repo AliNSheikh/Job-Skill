@@ -1,0 +1,16 @@
+{
+  "name": "job-apply-gpt-server",
+  "version": "1.0.0",
+  "description": "Backend for the Job Apply custom GPT and its Chrome autofill extension",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
